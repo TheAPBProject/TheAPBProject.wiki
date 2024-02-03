@@ -4,7 +4,7 @@ Supported prompts: Steam Deck, Xbox Series X|S
 
 # [DOWNLOAD](https://github.com/TheAPBProject/TheAPBProject/releases/tag/Yakuza)
 
-# Installation instructions
+# [HOW TO INSTALL](https://github.com/TheAPBProject/TheAPBProject/wiki/Installation)
 
 # Screenshots
 
