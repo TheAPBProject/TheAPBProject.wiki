@@ -2,6 +2,8 @@ Alternative prompts for Yakuza, a 2005 game available for the PlayStation 2.
 
 Supported prompts: Steam Deck, Xbox Series X|S
 
+# [DOWNLOAD](https://github.com/TheAPBProject/TheAPBProject/releases/tag/Yakuza)
+
 # Installation instructions
 
 # Screenshots
